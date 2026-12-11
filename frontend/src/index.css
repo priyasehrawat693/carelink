@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
