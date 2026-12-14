@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route,Link } from "react-router-dom";
 
 import Home from "../pages/public/Home";
 import Login from "../pages/public/Login";
-import Signup from "../pages/public/signup";
+import Signup from "../pages/public/Signup";
 import FindCare from "../pages/public/FindCare";
 
 import CaregiverProfileView from "../pages/public/CaregiverProfileView";
