@@ -1,4 +1,4 @@
-const VerificationDocument = require("../models/verificationDocument.model");
+const VerificationDocument = require("../models/VerificationDocument.model");
 const mongoose = require("mongoose");
 const User = require("../models/user.model");
 const Booking = require("../models/booking.model");

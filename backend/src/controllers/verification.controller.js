@@ -1,5 +1,5 @@
 
-const VerificationDocument = require("../models/verificationDocument.model");
+const VerificationDocument = require("../models/VerificationDocument.model");
 
 // Submit a document for verification.
 // documentUrl must come from a trusted file-storage service.
